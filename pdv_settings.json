@@ -1,0 +1,5 @@
+{
+  "allow_negative_stock": true,
+  "register_with_name_only": false,
+  "allow_guest_orders": true
+}
